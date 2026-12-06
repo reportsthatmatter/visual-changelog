@@ -678,3 +678,19 @@ Each report's landing page now links its full text as a Markdown file in the rep
 The first long essay is on the blog, linked from the About page: why inquiry reports are worth reading, and what is on the site now. Also fixed the Grenfell Tower Inquiry's registry line, which still said "Volume 1 of 7" although all seven volumes (all fourteen Parts) are ingested.
 
 ![The essay at /blog/why-reports-that-matter](2026-11-21-essay-published/essay-post.png)
+
+---
+
+## 2026-12-06 — Wide tables scroll on phones (launch audit)
+
+### Report tables on phones ([reportsthatmatter#501](https://github.com/reportsthatmatter/reportsthatmatter/pull/501))
+
+The first run of `pnpm audit:launch` found the US intelligence assessment's seven-column likelihood scale pushing its `/full` page 151 px wider than an iPhone 13's screen (130 px on a Pixel 7, 217 px at 320 px), and Southport's chronology tables doing the same on small screens. The stylesheet had no rule for tables. Below 52rem a report table now scrolls inside itself; desktop is unchanged.
+
+**Before** — the whole page slides left; the text loses its margin and is cut at the edge:
+
+![before](2026-12-06-phone-tables/before.png)
+
+**After** — the page keeps its margins; only the table scrolls:
+
+![after](2026-12-06-phone-tables/after.png)
