@@ -694,3 +694,17 @@ The first run of `pnpm audit:launch` found the US intelligence assessment's seve
 **After** — the page keeps its margins; only the table scrolls:
 
 ![after](2026-12-06-phone-tables/after.png)
+
+---
+
+## 2026-12-06 — Paragraph share cards
+
+A link to any paragraph now previews with its own card instead of the report's title card ([reportsthatmatter#506](https://github.com/reportsthatmatter/reportsthatmatter/pull/506), reportsthatmatter-2888). Each card is rendered on Cloudflare the first time its link is requested and kept in R2. The first card below was rendered on Cloudflare's own browser service; the others on the same code locally.
+
+![9/11 Commission: the National Intelligence Director recommendation](2026-12-06-paragraph-cards/911-intelligence-director.png)
+
+![Challenger accident report](2026-12-06-paragraph-cards/challenger.png)
+
+![Grenfell Tower Inquiry](2026-12-06-paragraph-cards/grenfell.png)
+
+![Post Office Horizon IT Inquiry: a report with no plate](2026-12-06-paragraph-cards/post-office.png)
