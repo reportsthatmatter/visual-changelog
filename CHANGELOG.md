@@ -722,3 +722,19 @@ A link to any paragraph now previews with its own card instead of the report's t
 ![Top of the page, desktop](2026-12-18-progress/desktop-top.png)
 
 ![Planned reports on an iPhone 13](2026-12-18-progress/iphone13-planned.png)
+
+---
+
+## 2026-12-18 — Phone header: three links at full tap size
+
+On phones the header showed all six links at 16 px tall. It now shows Reports, Search and Highlights, each 44 px tall; About, Press and Changelog stay in the footer, which lists every page ([reportsthatmatter#508](https://github.com/reportsthatmatter/reportsthatmatter/pull/508), reportsthatmatter-f2qx, decision 0018). The header is 105 px tall on an iPhone 13.
+
+**Before** (iPhone 13):
+
+![before](2026-12-18-phone-header/before-iphone13.png)
+
+**After** (iPhone 13, Pixel 7):
+
+![after, iPhone 13](2026-12-18-phone-header/after-iphone13.png)
+
+![after, Pixel 7](2026-12-18-phone-header/after-pixel7.png)
