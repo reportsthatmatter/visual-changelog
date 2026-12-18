@@ -708,3 +708,17 @@ A link to any paragraph now previews with its own card instead of the report's t
 ![Grenfell Tower Inquiry](2026-12-06-paragraph-cards/grenfell.png)
 
 ![Post Office Horizon IT Inquiry: a report with no plate](2026-12-06-paragraph-cards/post-office.png)
+
+---
+
+## 2026-12-18 — A public progress page
+
+[/progress](https://reportsthatmatter.org/progress) shows which reports are live, which are being prepared and how far each has got, and which are planned, built from the pipeline record ([reportsthatmatter#513](https://github.com/reportsthatmatter/reportsthatmatter/pull/513), [#516](https://github.com/reportsthatmatter/reportsthatmatter/pull/516), [#517](https://github.com/reportsthatmatter/reportsthatmatter/pull/517); reportsthatmatter-as31, r18i, 3yb3). Each planned report carries one public line on what it is. The footer links to it.
+
+![Top of the page on an iPhone 13](2026-12-18-progress/iphone13-top.png)
+
+![Planned reports, desktop](2026-12-18-progress/desktop-planned.png)
+
+![Top of the page, desktop](2026-12-18-progress/desktop-top.png)
+
+![Planned reports on an iPhone 13](2026-12-18-progress/iphone13-planned.png)
